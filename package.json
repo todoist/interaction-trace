@@ -71,7 +71,7 @@
         "@biomejs/biome": "2.6.4",
         "@todoist/tsconfig": "2.0.2",
         "@rollup/plugin-node-resolve": "16.1.0",
-        "@rollup/plugin-typescript": "12.3.1",
+        "@rollup/plugin-typescript": "12.4.0",
         "@testing-library/react": "16.3.3",
         "@types/node": "26.6.11",
         "@types/react": "19.3.3",
