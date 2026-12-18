@@ -68,7 +68,7 @@
         }
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.4",
+        "@biomejs/biome": "2.6.11",
         "@todoist/tsconfig": "2.0.2",
         "@rollup/plugin-node-resolve": "16.1.0",
         "@rollup/plugin-typescript": "12.4.0",
